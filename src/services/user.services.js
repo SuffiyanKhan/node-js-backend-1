@@ -1,4 +1,4 @@
-import userModel from "../module/user.module";
+import userModel from "../module/user.module.js";
 
 export const createUserServices = async (payload) => {
     try {
